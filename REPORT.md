@@ -50,7 +50,14 @@ sums and differences modulo 7¹⁵. The winning sum is divisible by 7¹⁷.
 A separate modular enumeration recovered the triple from the summands’
 prime sets without using the winning exponents.
 
-None of the 303 distinct triples in the catalogue copies checked on
-14 December 2026 had this c. The novelty claim is limited to the
-catalogues checked. [NumberDB high-quality triples](https://numberdb.org/Abc-triples_of_high_quality) ·
-[Benne de Weger’s special cases](https://math.deweger.net/abcgain/)
+This triple has the largest c among the published examples with quality
+above 1.5 that we checked. The two catalogues checked on 14 December 2026
+contained 303 distinct triples, of which 13 had quality above 1.5.
+[NumberDB high-quality triples](https://numberdb.org/Abc-triples_of_high_quality) ·
+[Benne de Weger’s special cases](https://math.deweger.net/abcgain/tables/specialcases.txt)
+
+The largest prior example in that comparison was Abderrahmane Nitaj’s
+triple, with c = 2 × 3³ × 5²³ × 953 = 613474845886230468750 and quality
+approximately 1.544433538. The new triple’s c is about 351,409 times
+as large. [Nitaj’s table](https://nitaj.users.lmno.cnrs.fr/abc.html) ·
+[NumberDB’s catalogue](https://numberdb.org/Abc-triples_of_high_quality)
