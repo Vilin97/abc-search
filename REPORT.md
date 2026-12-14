@@ -1,6 +1,7 @@
 # Discovery of an abc triple of quality 1.519559806450413…
 
 The search found the following triple on 14 December 2026 at 09:49 UTC.
+It sets the starting lower bound for the [B(0.5) competition](competition/README.md).
 
 | Term | Integer | Prime factorization |
 | --- | ---: | --- |

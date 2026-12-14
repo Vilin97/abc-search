@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-14T16:59:36Z",
+  "records": [
+    {
+      "time": "2026-12-14T09:49:13Z",
+      "side": "lower",
+      "value": "215580409493697049516355837",
+      "credit": "abc-search",
+      "evidence": "../REPORT.md"
+    },
+    {
+      "time": "2026-12-14T09:49:13Z",
+      "side": "upper",
+      "value": {"height": 6, "seed": "3000000000000000"},
+      "credit": "OpenAI, Theorem A",
+      "evidence": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L2388-L2409"
+    }
+  ]
+}

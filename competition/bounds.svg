@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 352" role="img" aria-labelledby="title desc">
+<title id="title">Bounds on B(0.5) over time</title>
+<desc id="desc">Step chart of verified lower and upper bounds on a shared iterated base-two logarithm scale. Exact values and dated evidence are in the standings.</desc>
+<style>.surface{fill:#fff}.ink{fill:#18263a}.muted{fill:#48576d}.grid{stroke:#dbe3ed}.upper{stroke:#994816;fill:#994816}.lower{stroke:#126888;fill:#126888}@media(prefers-color-scheme:dark){.surface{fill:#111a27}.ink{fill:#eff4ff}.muted{fill:#afbed1}.grid{stroke:#324358}.upper{stroke:#ffb878;fill:#ffb878}.lower{stroke:#80d9f4;fill:#80d9f4}}</style>
+<rect class="surface" width="780" height="352" rx="10"/>
+<g font-family="system-ui, sans-serif" font-size="14">
+<text x="25" y="32" class="ink" font-size="21" font-weight="600">Bounds on B(0.5)</text>
+<text x="25" y="54" class="muted">Iterated log₂ scale</text>
+<line class="grid" x1="58" y1="284.00" x2="650" y2="284.00"/>
+<text class="muted" x="46" y="289.00" text-anchor="end">4</text>
+<line class="grid" x1="58" y1="221.71" x2="650" y2="221.71"/>
+<text class="muted" x="46" y="226.71" text-anchor="end">6</text>
+<line class="grid" x1="58" y1="159.43" x2="650" y2="159.43"/>
+<text class="muted" x="46" y="164.43" text-anchor="end">8</text>
+<line class="grid" x1="58" y1="97.14" x2="650" y2="97.14"/>
+<text class="muted" x="46" y="102.14" text-anchor="end">10</text>
+<line class="grid" x1="58.00" y1="66" x2="58.00" y2="289"/>
+<text class="muted" text-anchor="middle" x="58.00" y="311">14 Dec 09:49</text>
+<line class="grid" x1="206.00" y1="66" x2="206.00" y2="289"/>
+<text class="muted" text-anchor="middle" x="206.00" y="311">14 Dec 11:36</text>
+<line class="grid" x1="354.00" y1="66" x2="354.00" y2="289"/>
+<text class="muted" text-anchor="middle" x="354.00" y="311">14 Dec 13:24</text>
+<line class="grid" x1="502.00" y1="66" x2="502.00" y2="289"/>
+<text class="muted" text-anchor="middle" x="502.00" y="311">14 Dec 15:12</text>
+<line class="grid" x1="650.00" y1="66" x2="650.00" y2="289"/>
+<text class="muted" text-anchor="middle" x="650.00" y="311">14 Dec 16:59</text>
+<text x="354" y="338" class="muted" text-anchor="middle">Time (UTC)</text>
+<path class="upper" d="M 58.00 84.47 H 650" style="fill:none" stroke-width="3" stroke-dasharray="8 5"/>
+<circle class="upper" cx="58.00" cy="84.47" r="4"><title>Upper bound tow_6(3000000000000000)</title></circle>
+<path class="lower" d="M 58.00 268.01 H 650" style="fill:none" stroke-width="3" stroke-dasharray="none"/>
+<circle class="lower" cx="58.00" cy="268.01" r="4"><title>Lower bound 215580409493697049516355837</title></circle>
+<text class="ink" x="664" y="89.47">Upper bound</text>
+<text class="ink" x="664" y="273.01">Lower bound</text>
+</g>
+</svg>
