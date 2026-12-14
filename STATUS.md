@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-14 22:00:00 UTC · [Machine-readable snapshot](status.json)
+2026-12-14 23:54:24 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -14,6 +14,23 @@
 | Distinct audited triples | 379 |
 
 Highest audited quality, including catalogue entries, is **1.519559806450**. The target is strictly above 1.5.
+
+## Hillclimb progress
+
+[Competition standings](https://github.com/Vilin97/abc-hillclimb#standings)
+
+**Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_4(9600003)`
+
+GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**.
+
+| Search | Completed shards | Checks | Running | Queued | Errors |
+|---|---:|---:|---:|---:|---:|
+| minisforum2 | 33,638 | 877,642,898,268 | 4 | 53,482 | 0 |
+| Azure | 696 | 696,713,381 | 0 | 0 | 0 |
+
+Individual checks can overlap across methods.
+
+The best logged local tower-4 replay is `tow_4(136)`. The accepted bracket is tracked separately above.
 
 ## Workers
 
