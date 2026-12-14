@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14 04:26:29 UTC",
+  "updated": "2026-12-14 04:27:17 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "No qualifying certificate recorded.",
   "shards": {
-    "done": 966042,
-    "running": 29,
-    "pending": 4402,
+    "done": 966623,
+    "running": 28,
+    "pending": 4058,
     "error": 0
   },
-  "tests": 13320371765380,
+  "tests": 13320909843044,
   "audited": 305,
   "best_quality": 1.4805338259788385,
   "services": {
@@ -81,8 +81,8 @@
       "tests": 10994650
     },
     "dual": {
-      "shards": 30728,
-      "tests": 149207021135
+      "shards": 30744,
+      "tests": 149207434327
     },
     "dual-factor": {
       "shards": 452,
@@ -93,8 +93,8 @@
       "tests": 14878759
     },
     "evolve": {
-      "shards": 14675,
-      "tests": 27025431
+      "shards": 14684,
+      "tests": 27042490
     },
     "evolve-affine": {
       "shards": 136,
@@ -105,20 +105,20 @@
       "tests": 631811
     },
     "exact-focus": {
-      "shards": 3617,
-      "tests": 30364252090
+      "shards": 3626,
+      "tests": 30503868141
     },
     "exact-gap": {
       "shards": 6269,
       "tests": 960239432
     },
     "exact-pair": {
-      "shards": 1539,
-      "tests": 3367169894
+      "shards": 1654,
+      "tests": 3535628947
     },
     "exact-rect": {
-      "shards": 248989,
-      "tests": 27823308224
+      "shards": 249241,
+      "tests": 27927307545
     },
     "exact-small": {
       "shards": 1405,
@@ -141,16 +141,16 @@
       "tests": 730293158
     },
     "gpu": {
-      "shards": 1688,
-      "tests": 5953805130
+      "shards": 1692,
+      "tests": 5958086525
     },
     "lambda": {
       "shards": 1,
       "tests": 898
     },
     "lat": {
-      "shards": 37700,
-      "tests": 36207744985
+      "shards": 37734,
+      "tests": 36238553191
     },
     "lift": {
       "shards": 595,
@@ -193,8 +193,8 @@
       "tests": 18943336
     },
     "mult": {
-      "shards": 56722,
-      "tests": 3626970551
+      "shards": 56799,
+      "tests": 3631470758
     },
     "mult-crt": {
       "shards": 1506,
@@ -269,8 +269,8 @@
       "tests": 11189570
     },
     "padic-skew": {
-      "shards": 1994,
-      "tests": 3157061102
+      "shards": 2041,
+      "tests": 3218638103
     },
     "pair": {
       "shards": 709,
@@ -293,8 +293,8 @@
       "tests": 68428002
     },
     "real-unit": {
-      "shards": 14464,
-      "tests": 874297272
+      "shards": 14474,
+      "tests": 874938420
     },
     "rootcol": {
       "shards": 5696,
@@ -305,8 +305,8 @@
       "tests": 14435865
     },
     "round": {
-      "shards": 20550,
-      "tests": 44842640058
+      "shards": 20558,
+      "tests": 44866405089
     },
     "square-crt": {
       "shards": 660,

@@ -1,16 +1,16 @@
 # Search status
 
-2026-12-14 04:26:29 UTC · [Machine-readable snapshot](status.json)
+2026-12-14 04:27:17 UTC · [Machine-readable snapshot](status.json)
 
 **No qualifying certificate recorded.**
 
 | Measure | Count |
 |---|---:|
-| Shards · done | 966,042 |
-| Shards · running | 29 |
-| Shards · pending | 4,402 |
+| Shards · done | 966,623 |
+| Shards · running | 28 |
+| Shards · pending | 4,058 |
 | Shards · error | 0 |
-| Tests in completed shards | 13,320,371,765,380 |
+| Tests in completed shards | 13,320,909,843,044 |
 | Distinct audited triples | 305 |
 
 Highest audited quality, including catalogue entries, is **1.480533825979**. The target is strictly above 1.5.
@@ -34,28 +34,28 @@ Methods count tests differently and can overlap. These figures do not measure un
 |---|---:|---:|
 | mandatory-support | 265,287 | 12,674,825,535,363 |
 | fixed-support | 2,811 | 151,088,263,114 |
-| dual | 30,728 | 149,207,021,135 |
+| dual | 30,744 | 149,207,434,327 |
 | pair | 709 | 54,277,339,380 |
-| round | 20,550 | 44,842,640,058 |
-| lat | 37,700 | 36,207,744,985 |
-| exact-focus | 3,617 | 30,364,252,090 |
+| round | 20,558 | 44,866,405,089 |
+| lat | 37,734 | 36,238,553,191 |
+| exact-focus | 3,626 | 30,503,868,141 |
 | variants | 4,115 | 29,573,790,484 |
-| exact-rect | 248,989 | 27,823,308,224 |
+| exact-rect | 249,241 | 27,927,307,545 |
 | line | 56,014 | 25,504,262,401 |
 | extra-prime | 896 | 25,313,909,546 |
 | exact-unit | 7,165 | 21,229,964,206 |
 | padic | 82,626 | 10,015,109,985 |
 | near | 1,074 | 7,349,133,184 |
-| gpu | 1,688 | 5,953,805,130 |
+| gpu | 1,692 | 5,958,086,525 |
 | structured | 21,004 | 5,245,992,373 |
-| mult | 56,722 | 3,626,970,551 |
-| exact-pair | 1,539 | 3,367,169,894 |
-| padic-skew | 1,994 | 3,157,061,102 |
+| mult | 56,799 | 3,631,470,758 |
+| exact-pair | 1,654 | 3,535,628,947 |
+| padic-skew | 2,041 | 3,218,638,103 |
 | sunit | 1,997 | 2,135,762,567 |
 | padic-box | 1,777 | 1,005,086,192 |
 | exact-gap | 6,269 | 960,239,432 |
 | padic-coeff | 732 | 918,030,072 |
-| real-unit | 14,464 | 874,297,272 |
+| real-unit | 14,474 | 874,938,420 |
 | fold | 677 | 730,293,158 |
 | mixlat | 650 | 656,211,267 |
 | exact-small | 1,405 | 529,977,920 |
@@ -82,7 +82,7 @@ Methods count tests differently and can overlap. These figures do not measure un
 | norm | 2,780 | 35,792,235 |
 | anchor-gap-exact | 216 | 31,634,944 |
 | constrained | 500 | 28,134,132 |
-| evolve | 14,675 | 27,025,431 |
+| evolve | 14,684 | 27,042,490 |
 | padic-cf-factor | 384 | 22,536,150 |
 | mult-crt | 1,506 | 19,550,653 |
 | mod | 1,418 | 18,943,336 |
