@@ -1,0 +1,13 @@
+[Unit]
+Description=Parallel abc triple search
+ConditionPathExists=!%h/Github/abc-search/runs/certificate.json
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Github/abc-search
+ExecStart=%h/Github/abc-search/.venv/bin/python runner.py service --workers 28
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

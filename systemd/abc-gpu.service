@@ -1,0 +1,13 @@
+[Unit]
+Description=GPU modular abc search and exact host screening
+ConditionPathExists=!%h/Github/abc-search/runs/certificate.json
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Github/abc-search
+ExecStart=%h/Github/abc-search/.venv/bin/python gpu_runner.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

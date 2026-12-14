@@ -1,0 +1,13 @@
+[Unit]
+Description=Exhaustive abc radical rectangle scheduler
+ConditionPathExists=!%h/Github/abc-search/runs/certificate.json
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Github/abc-search
+ExecStart=%h/Github/abc-search/.venv/bin/python exhaust.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

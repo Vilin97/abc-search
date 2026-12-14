@@ -1,0 +1,11 @@
+[Unit]
+Description=Publish aggregate abc search progress on GitHub
+StartLimitIntervalSec=1h
+StartLimitBurst=6
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Github/abc-search
+ExecStart=/bin/bash publish-status.sh
+TimeoutStartSec=5min
+Restart=on-failure
+RestartSec=5min

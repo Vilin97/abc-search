@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh public abc search status every two hours
+[Timer]
+OnCalendar=*-*-* 00/2:00:00 UTC
+Persistent=true
+AccuracySec=10s
+[Install]
+WantedBy=timers.target

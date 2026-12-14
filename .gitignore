@@ -1,0 +1,14 @@
+/runs/
+/sources/
+/deps/
+/.venv/
+/search
+/search.new
+/services/
+__pycache__/
+*.bin
+*.sqlite*
+*.log
+*.tmp
+*.jsonl
+.env*

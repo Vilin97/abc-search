@@ -1,0 +1,12 @@
+[Unit]
+Description=Checkpoint disjoint prime support searches
+After=abc-search.service
+[Service]
+WorkingDirectory=%h/Github/abc-search
+ExecStart=%h/Github/abc-search/.venv/bin/python -u splitkeeper.py
+Restart=on-failure
+RestartSec=60
+Nice=15
+MemoryMax=3G
+[Install]
+WantedBy=default.target
