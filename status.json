@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-14 04:27:17 UTC",
+  "updated": "2026-12-14 06:00:00 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "No qualifying certificate recorded.",
   "shards": {
-    "done": 966623,
-    "running": 28,
-    "pending": 4058,
+    "done": 1095023,
+    "running": 29,
+    "pending": 125,
     "error": 0
   },
-  "tests": 13320909843044,
-  "audited": 305,
+  "tests": 14487499691006,
+  "audited": 312,
   "best_quality": 1.4805338259788385,
   "services": {
     "search": "active",
@@ -29,28 +29,28 @@
       "tests": 8099292
     },
     "anchor-cross-batch": {
-      "shards": 88,
-      "tests": 73457697
+      "shards": 144,
+      "tests": 111592006
     },
     "anchor-cross-batch-factor": {
-      "shards": 264,
-      "tests": 203582253
+      "shards": 432,
+      "tests": 341861526
     },
     "anchor-cross-factor": {
       "shards": 3325,
       "tests": 181394
     },
     "anchor-gap": {
-      "shards": 422,
-      "tests": 531423
+      "shards": 866,
+      "tests": 1102921
     },
     "anchor-gap-exact": {
-      "shards": 216,
-      "tests": 31634944
+      "shards": 456,
+      "tests": 66335761
     },
     "anchor-gap-factor": {
-      "shards": 1918,
-      "tests": 138668
+      "shards": 2034,
+      "tests": 290024
     },
     "belyi": {
       "shards": 252,
@@ -69,8 +69,8 @@
       "tests": 10920815
     },
     "cross-factor": {
-      "shards": 1439,
-      "tests": 13431260
+      "shards": 6303,
+      "tests": 31044340
     },
     "crt": {
       "shards": 8470,
@@ -81,8 +81,8 @@
       "tests": 10994650
     },
     "dual": {
-      "shards": 30744,
-      "tests": 149207434327
+      "shards": 33191,
+      "tests": 151961510058
     },
     "dual-factor": {
       "shards": 452,
@@ -93,32 +93,32 @@
       "tests": 14878759
     },
     "evolve": {
-      "shards": 14684,
-      "tests": 27042490
+      "shards": 15938,
+      "tests": 29475260
     },
     "evolve-affine": {
-      "shards": 136,
-      "tests": 655945
+      "shards": 400,
+      "tests": 1925424
     },
     "evolve-two": {
-      "shards": 88,
-      "tests": 631811
+      "shards": 264,
+      "tests": 1931154
     },
     "exact-focus": {
-      "shards": 3626,
-      "tests": 30503868141
+      "shards": 7505,
+      "tests": 93172615835
     },
     "exact-gap": {
       "shards": 6269,
       "tests": 960239432
     },
     "exact-pair": {
-      "shards": 1654,
-      "tests": 3535628947
+      "shards": 2736,
+      "tests": 5657889252
     },
     "exact-rect": {
-      "shards": 249241,
-      "tests": 27927307545
+      "shards": 291073,
+      "tests": 34877446915
     },
     "exact-small": {
       "shards": 1405,
@@ -140,17 +140,21 @@
       "shards": 677,
       "tests": 730293158
     },
+    "gap-strip": {
+      "shards": 504,
+      "tests": 1042606832
+    },
     "gpu": {
-      "shards": 1692,
-      "tests": 5958086525
+      "shards": 2354,
+      "tests": 6204960794
     },
     "lambda": {
       "shards": 1,
       "tests": 898
     },
     "lat": {
-      "shards": 37734,
-      "tests": 36238553191
+      "shards": 42149,
+      "tests": 39975534214
     },
     "lift": {
       "shards": 595,
@@ -165,24 +169,24 @@
       "tests": 71146474
     },
     "line": {
-      "shards": 56014,
-      "tests": 25504262401
+      "shards": 58726,
+      "tests": 26702702286
     },
     "mandatory-support": {
-      "shards": 265287,
-      "tests": 12674825535363
+      "shards": 299258,
+      "tests": 13559805657860
     },
     "mixed": {
       "shards": 535,
       "tests": 351756739
     },
     "mixed-padic": {
-      "shards": 5548,
-      "tests": 81973911
+      "shards": 6043,
+      "tests": 134412156
     },
     "mixed-padic-factor": {
-      "shards": 173,
-      "tests": 13904929
+      "shards": 294,
+      "tests": 24639598
     },
     "mixlat": {
       "shards": 650,
@@ -193,20 +197,20 @@
       "tests": 18943336
     },
     "mult": {
-      "shards": 56799,
-      "tests": 3631470758
+      "shards": 62287,
+      "tests": 4006224083
     },
     "mult-crt": {
-      "shards": 1506,
-      "tests": 19550653
+      "shards": 2190,
+      "tests": 28713457
     },
     "mult-two": {
-      "shards": 88,
-      "tests": 4576688
+      "shards": 264,
+      "tests": 12757684
     },
     "mult-two-crt": {
-      "shards": 88,
-      "tests": 1225382
+      "shards": 264,
+      "tests": 3281488
     },
     "near": {
       "shards": 1074,
@@ -217,84 +221,108 @@
       "tests": 35792235
     },
     "padic": {
-      "shards": 82626,
-      "tests": 10015109985
+      "shards": 90412,
+      "tests": 10880519858
     },
     "padic-box": {
-      "shards": 1777,
-      "tests": 1005086192
+      "shards": 2746,
+      "tests": 1540772817
     },
     "padic-box-crt": {
-      "shards": 940,
-      "tests": 371209592
+      "shards": 1434,
+      "tests": 575947676
     },
     "padic-cf": {
-      "shards": 128,
-      "tests": 8651827
+      "shards": 248,
+      "tests": 16227866
     },
     "padic-cf-cell-factor": {
       "shards": 3030,
       "tests": 62124
     },
     "padic-cf-factor": {
-      "shards": 384,
-      "tests": 22536150
+      "shards": 744,
+      "tests": 41989152
     },
     "padic-coeff": {
-      "shards": 732,
-      "tests": 918030072
+      "shards": 1212,
+      "tests": 1558310821
     },
     "padic-coeff-cell": {
       "shards": 2984,
       "tests": 93924
     },
     "padic-diagonal": {
-      "shards": 560,
-      "tests": 44763807
+      "shards": 1010,
+      "tests": 80690733
     },
     "padic-diagonal-cell": {
       "shards": 6262,
       "tests": 71014
     },
     "padic-diagonal-factor": {
-      "shards": 100,
-      "tests": 5366616
+      "shards": 190,
+      "tests": 9607128
     },
     "padic-diagonal-sweep": {
-      "shards": 93,
-      "tests": 8129546
+      "shards": 213,
+      "tests": 16763638
     },
     "padic-diagonal-sweep-factor": {
-      "shards": 47,
-      "tests": 11189570
+      "shards": 107,
+      "tests": 23284294
     },
     "padic-skew": {
-      "shards": 2041,
-      "tests": 3218638103
+      "shards": 2925,
+      "tests": 4745170384
+    },
+    "padic-tile": {
+      "shards": 1650,
+      "tests": 1982597579
+    },
+    "padic-tile-crt": {
+      "shards": 597,
+      "tests": 337422522
+    },
+    "padic-tile-gap": {
+      "shards": 330,
+      "tests": 54522684
     },
     "pair": {
       "shards": 709,
       "tests": 54277339380
     },
     "power-cf": {
-      "shards": 66,
-      "tests": 14271298
+      "shards": 156,
+      "tests": 35042716
     },
     "power-cf-factor": {
-      "shards": 198,
-      "tests": 37567943
+      "shards": 468,
+      "tests": 93618833
+    },
+    "power-strip": {
+      "shards": 624,
+      "tests": 203367965
     },
     "powers": {
       "shards": 829,
       "tests": 16341186
+    },
+    "prime-profile": {
+      "shards": 210,
+      "tests": 187632198327
     },
     "projection": {
       "shards": 710,
       "tests": 68428002
     },
     "real-unit": {
-      "shards": 14474,
-      "tests": 874938420
+      "shards": 15842,
+      "tests": 957709371
+    },
+    "residue-strip": {
+      "shards": 668,
+      "tests": 575813920
     },
     "rootcol": {
       "shards": 5696,
@@ -305,44 +333,48 @@
       "tests": 14435865
     },
     "round": {
-      "shards": 20558,
-      "tests": 44866405089
+      "shards": 21775,
+      "tests": 47622137215
     },
     "square-crt": {
-      "shards": 660,
-      "tests": 134420557
+      "shards": 996,
+      "tests": 205291197
     },
     "square-crt-batch": {
       "shards": 84,
       "tests": 68065
     },
     "structured": {
-      "shards": 21004,
-      "tests": 5245992373
+      "shards": 22704,
+      "tests": 5617677567
     },
     "sunit": {
-      "shards": 1997,
-      "tests": 2135762567
+      "shards": 2426,
+      "tests": 3349943379
     },
     "surd": {
       "shards": 2000,
       "tests": 510668002
+    },
+    "unit-sphere": {
+      "shards": 432,
+      "tests": 21196893
     },
     "variants": {
       "shards": 4115,
       "tests": 29573790484
     },
     "wide-padic": {
-      "shards": 192,
-      "tests": 470050020
+      "shards": 522,
+      "tests": 1265349288
     },
     "wide-padic-cell-factor": {
       "shards": 15781,
       "tests": 119461404
     },
     "wide-padic-factor": {
-      "shards": 64,
-      "tests": 94435767
+      "shards": 174,
+      "tests": 257203957
     }
   }
 }
