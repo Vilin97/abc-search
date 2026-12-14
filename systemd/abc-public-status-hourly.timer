@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh public abc search status on odd UTC hours
+
+[Timer]
+OnCalendar=*-*-* 01/2:00:00 UTC
+Persistent=true
+AccuracySec=10s
+Unit=abc-public-status.service
+
+[Install]
+WantedBy=timers.target

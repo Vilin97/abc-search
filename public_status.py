@@ -6,6 +6,7 @@ import sqlite3
 import subprocess
 import re
 from verify import BOUND,verify
+import hillclimb_status
 
 def snapshot():
     db=sqlite3.connect("file:runs/progress.sqlite3?mode=ro",uri=True,timeout=60)
@@ -37,7 +38,8 @@ def snapshot():
             outcome="Certificate file present. Verification failed."
     return dict(updated=stamp,cutoff=str(BOUND),outcome=outcome,shards=counts,
                 tests=sum(m['tests'] for m in methods.values()),audited=audited,
-                best_quality=best,services=services,methods=methods)
+                best_quality=best,services=services,methods=methods,
+                hillclimb=hillclimb_status.snapshot())
 
 def write():
     s=snapshot()
@@ -50,6 +52,7 @@ def write():
                   f"| Distinct audited triples | {s['audited']:,} |",""])
     if s['best_quality'] is not None:
         lines.append(f"Highest audited quality, including catalogue entries, is **{s['best_quality']:.12f}**. The target is strictly above 1.5.")
+    lines.extend(hillclimb_status.markdown(s["hillclimb"]))
     lines.extend(["","## Workers","", "| Service | State |","|---|---|"])
     for name,state in s['services'].items():
         lines.append(f"| abc-{name} | {state} |")
