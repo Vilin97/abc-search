@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 16:27:18 UTC",
+  "updated": "2026-12-15 17:00:00 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "A certificate passed the arithmetic checks. Novelty requires separate review.",
   "shards": {
@@ -456,12 +456,12 @@
     },
     "minisforum2_search": {
       "shards": {
-        "done": 208698,
+        "done": 212796,
         "running": 4,
-        "pending": 75588,
+        "pending": 75353,
         "error": 0
       },
-      "tests": 5078128407196
+      "tests": 5078364582810
     },
     "local_replay_upper_seed": 121,
     "azure_search": {
@@ -475,26 +475,26 @@
     },
     "doppio_cpu_search": {
       "shards": {
-        "done": 3342,
-        "running": 7,
-        "pending": 2996,
+        "done": 25380,
+        "running": 0,
+        "pending": 0,
         "error": 0
       },
-      "tests": 68
+      "tests": 887
     },
     "americano_gpu_search": {
       "shards": {
-        "done": 17364,
-        "running": 2,
-        "pending": 3762,
+        "done": 21128,
+        "running": 0,
+        "pending": 0,
         "error": 0
       },
-      "tests": 380405,
+      "tests": 416538,
       "gpu_scans": {
-        "records": 704002456075,
-        "passes": 267305,
-        "counted_shards": 17364,
-        "completed_exact_shards": 17364
+        "records": 922857695088,
+        "passes": 348552,
+        "counted_shards": 21128,
+        "completed_exact_shards": 21128
       }
     }
   },
@@ -515,7 +515,8 @@
       "2026-12-15T01:13:23Z": "79155834748074705392935412739",
       "2026-12-15T01:13:39Z": "80014138595947786620667291765",
       "2026-12-15T01:13:41Z": "81235509363077142672072858599",
-      "2026-12-15T01:17:37Z": "82072693630580284214840827937"
+      "2026-12-15T01:17:37Z": "82072693630580284214840827937",
+      "2026-12-15T16:42:34Z": "83717579305151266807111214405"
     }
   }
 }

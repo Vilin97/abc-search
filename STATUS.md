@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-15 16:27:18 UTC · [Machine-readable snapshot](status.json)
+2026-12-15 17:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -25,14 +25,14 @@ GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**
 
 | Search | Completed shards | Engine checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 208,698 | 5,078,128,407,196 | 4 | 75,588 | 0 |
+| minisforum2 | 212,796 | 5,078,364,582,810 | 4 | 75,353 | 0 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
-| Doppio CPU | 3,342 | 68 | 7 | 2,996 | 0 |
-| Americano GPUs | 17,364 | 380,405 | 2 | 3,762 | 0 |
+| Doppio CPU | 25,380 | 887 | 0 | 0 | 0 |
+| Americano GPUs | 21,128 | 416,538 | 0 | 0 | 0 |
 
 Engine checks count different operations across methods. On Americano, they count exact residue collisions checked on the CPU.
 
-Americano scanned **704,002,456,075 pool records** across **267,305 modulus passes** in completed GPU shards. A record is counted once per pass, including repeat visits across moduli.
+Americano scanned **922,857,695,088 pool records** across **348,552 modulus passes** in completed GPU shards. A record is counted once per pass, including repeat visits across moduli.
 
 The best logged local tower-4 replay is `tow_4(121)`. The accepted bracket is tracked separately above.
 
@@ -43,7 +43,7 @@ The best logged local tower-4 replay is `tow_4(121)`. The accepted bracket is tr
 | Measurement | Largest c recorded |
 |---|---:|
 | minisforum2 audit | `1214423145848145887109589560285517097` |
-| Americano GPU-assisted check | `82072693630580284214840827937` |
+| Americano GPU-assisted check | `83717579305151266807111214405` |
 | **Overall recorded maximum** | **`1214423145848145887109589560285517097`** |
 
 The CPU trace covers independently audited reports. The GPU trace starts when height logging was enabled and covers primitive candidates entering the exact host-side radical check after a GPU residue match. The plots do not use configured ceilings, and a checked height does not imply a qualifying triple.
