@@ -10,6 +10,7 @@ from urllib.request import urlopen
 
 CONTEST = "https://github.com/Vilin97/abc-hillclimb"
 STATES = ("done", "running", "pending", "error")
+GPU_SCAN_FIELDS = ("records", "passes", "counted_shards", "completed_exact_shards")
 
 
 def service_state(unit):
@@ -41,6 +42,21 @@ def worker_counts(path):
         return counts(db.execute(
             "SELECT state, count(*), coalesce(sum(tested), 0) FROM work GROUP BY state"
         ))
+
+
+def gpu_scan_metrics(helper):
+    raw = subprocess.check_output([helper, "scan-metrics"], text=True, timeout=25,
+                                  stderr=subprocess.DEVNULL)
+    if len(raw) > 4096:
+        raise ValueError("Invalid GPU scan totals")
+    metrics = json.loads(raw)
+    if not isinstance(metrics, dict) or set(metrics) != set(GPU_SCAN_FIELDS):
+        raise ValueError("Invalid GPU scan totals")
+    if any(type(value) is not int or not 0 <= value < 10**30 for value in metrics.values()):
+        raise ValueError("Invalid GPU scan totals")
+    if not metrics["counted_shards"] <= metrics["completed_exact_shards"]:
+        raise ValueError("Invalid GPU shard totals")
+    return metrics
 
 
 def replay_upper(directories):
@@ -115,6 +131,12 @@ def snapshot():
                 data[key] = counts(json.loads(raw))
         except (OSError, ValueError, TypeError, subprocess.SubprocessError):
             pass
+    gpu_helper = os.environ.get("ABC_AMERICANO_STATUS_HELPER")
+    if gpu_helper and "americano_gpu_search" in data:
+        try:
+            data["americano_gpu_search"]["gpu_scans"] = gpu_scan_metrics(gpu_helper)
+        except (OSError, ValueError, subprocess.SubprocessError):
+            pass
     return data
 
 
@@ -129,7 +151,7 @@ def markdown(data):
         lines += ["The contest bracket could not be refreshed for this snapshot.", ""]
     lines += [f"GPT-6.3 Astra on minisforum2 · lower bound **{data['services']['lower']}**"
               f" · upper bound **{data['services']['upper']}**.", "",
-              "| Search | Completed shards | Checks | Running | Queued | Errors |",
+              "| Search | Completed shards | Engine checks | Running | Queued | Errors |",
               "|---|---:|---:|---:|---:|---:|"]
     for key, name in (("minisforum2_search", "minisforum2"), ("azure_search", "Azure"),
                       ("americano_gpu_search", "Americano GPUs")):
@@ -140,7 +162,16 @@ def markdown(data):
         shards = stats["shards"]
         lines.append(f"| {name} | {shards['done']:,} | {stats['tests']:,} | "
                      f"{shards['running']:,} | {shards['pending']:,} | {shards['error']:,} |")
-    lines += ["", "Individual checks can overlap across methods.", ""]
+    lines += ["", "Engine checks count different operations across methods. On Americano,"
+              " they count exact residue collisions checked on the CPU.", ""]
+    gpu_scans = data.get("americano_gpu_search", {}).get("gpu_scans")
+    if gpu_scans is not None:
+        lines += [f"Americano scanned **{gpu_scans['records']:,} pool records** across "
+                  f"**{gpu_scans['passes']:,} modulus passes** in completed GPU shards."
+                  " A record is counted once per pass, including repeat visits across moduli.", ""]
+        if gpu_scans["counted_shards"] < gpu_scans["completed_exact_shards"]:
+            lines += [f"Pool files were available for {gpu_scans['counted_shards']:,} of "
+                      f"{gpu_scans['completed_exact_shards']:,} completed GPU shards.", ""]
     if "local_replay_upper_seed" in data:
         seed = data["local_replay_upper_seed"]
         lines.append(f"The best logged local tower-4 replay is `tow_4({seed})`."
