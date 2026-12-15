@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 00:31:52 UTC",
+  "updated": "2026-12-15 01:00:00 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "A certificate passed the arithmetic checks. Novelty requires separate review.",
   "shards": {
@@ -452,18 +452,18 @@
     },
     "public_bounds": {
       "lower": "215580409493697049516355837",
-      "upper": "tow_4(131)"
+      "upper": "tow_4(127)"
     },
     "minisforum2_search": {
       "shards": {
-        "done": 37337,
+        "done": 44359,
         "running": 4,
-        "pending": 63565,
+        "pending": 62127,
         "error": 0
       },
-      "tests": 922455166815
+      "tests": 922617325440
     },
-    "local_replay_upper_seed": 127,
+    "local_replay_upper_seed": 123,
     "azure_search": {
       "shards": {
         "done": 696,
@@ -475,12 +475,12 @@
     },
     "americano_gpu_search": {
       "shards": {
-        "done": 3878,
+        "done": 7345,
         "running": 2,
-        "pending": 3641,
+        "pending": 174,
         "error": 0
       },
-      "tests": 25490
+      "tests": 67177
     }
   },
   "checked_height": {
@@ -494,7 +494,9 @@
       "2026-12-14T23:39:24Z": "1214423145848145887109589560285517097"
     },
     "gpu_check": {
-      "2026-12-15T00:30:22Z": "56257649211545637149583644992"
+      "2026-12-15T00:30:22Z": "56257649211545637149583644992",
+      "2026-12-15T00:32:55Z": "78083770093284144921231512669",
+      "2026-12-15T00:40:36Z": "78249959346217133162537125423"
     }
   }
 }
