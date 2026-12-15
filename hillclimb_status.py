@@ -104,12 +104,15 @@ def snapshot():
             data["local_replay_upper_seed"] = seed
     except (OSError, ValueError):
         pass
-    helper = os.environ.get("ABC_AZURE_STATUS_HELPER")
-    if helper:
+    for variable, key in (("ABC_AZURE_STATUS_HELPER", "azure_search"),
+                          ("ABC_AMERICANO_STATUS_HELPER", "americano_gpu_search")):
+        helper = os.environ.get(variable)
+        if not helper:
+            continue
         try:
-            raw = subprocess.check_output([helper], text=True, timeout=12, stderr=subprocess.DEVNULL)
+            raw = subprocess.check_output([helper], text=True, timeout=25, stderr=subprocess.DEVNULL)
             if len(raw) <= 4096:
-                data["azure_search"] = counts(json.loads(raw))
+                data[key] = counts(json.loads(raw))
         except (OSError, ValueError, TypeError, subprocess.SubprocessError):
             pass
     return data
@@ -128,7 +131,8 @@ def markdown(data):
               f" · upper bound **{data['services']['upper']}**.", "",
               "| Search | Completed shards | Checks | Running | Queued | Errors |",
               "|---|---:|---:|---:|---:|---:|"]
-    for key, name in (("minisforum2_search", "minisforum2"), ("azure_search", "Azure")):
+    for key, name in (("minisforum2_search", "minisforum2"), ("azure_search", "Azure"),
+                      ("americano_gpu_search", "Americano GPUs")):
         stats = data.get(key)
         if stats is None:
             lines.append(f"| {name} | unavailable | — | — | — | — |")
