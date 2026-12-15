@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 324" role="img" aria-labelledby="title desc">
+<title id="title">Largest recorded c over time</title>
+<desc id="desc">Separate cumulative maxima for audited CPU candidates and instrumented GPU-assisted checks. The vertical scale is logarithmic.</desc>
+<style>.bg{fill:#fff}.ink{fill:#17233a}.muted{fill:#48576b}.grid{stroke:#dce5ef}.cpu_audit{stroke:#087598;fill:#087598}.gpu_check{stroke:#a34216;fill:#a34216}@media(prefers-color-scheme:dark){.bg{fill:#0e1726}.ink{fill:#eef4ff}.muted{fill:#b3c1d4}.grid{stroke:#334460}.cpu_audit{stroke:#72d8fa;fill:#72d8fa}.gpu_check{stroke:#ffb27e;fill:#ffb27e}}</style>
+<rect class="bg" width="744" height="324" rx="10"/>
+<g font-family="system-ui,sans-serif" font-size="13">
+<text class="ink" x="22" y="32" font-size="22" font-weight="600">Largest recorded c over time</text>
+<text class="muted" x="22" y="55">Candidate height on a log₁₀ scale</text>
+<line class="grid" x1="65" x2="697" y1="254.00" y2="254.00"/>
+<text class="muted" x="55" y="258.00" text-anchor="end">10^27</text>
+<line class="grid" x1="65" x2="697" y1="220.00" y2="220.00"/>
+<text class="muted" x="55" y="224.00" text-anchor="end">10^29</text>
+<line class="grid" x1="65" x2="697" y1="186.00" y2="186.00"/>
+<text class="muted" x="55" y="190.00" text-anchor="end">10^31</text>
+<line class="grid" x1="65" x2="697" y1="152.00" y2="152.00"/>
+<text class="muted" x="55" y="156.00" text-anchor="end">10^33</text>
+<line class="grid" x1="65" x2="697" y1="118.00" y2="118.00"/>
+<text class="muted" x="55" y="122.00" text-anchor="end">10^35</text>
+<line class="grid" x1="65" x2="697" y1="84.00" y2="84.00"/>
+<text class="muted" x="55" y="88.00" text-anchor="end">10^37</text>
+<line class="grid" x1="65.00" x2="65.00" y1="84" y2="259"/>
+<text class="muted" x="65.00" y="279" text-anchor="middle">14 Dec 18:20</text>
+<line class="grid" x1="210.85" x2="210.85" y1="84" y2="259"/>
+<text class="muted" x="210.85" y="279" text-anchor="middle">14 Dec 19:53</text>
+<line class="grid" x1="356.69" x2="356.69" y1="84" y2="259"/>
+<text class="muted" x="356.69" y="279" text-anchor="middle">14 Dec 21:25</text>
+<line class="grid" x1="502.54" x2="502.54" y1="84" y2="259"/>
+<text class="muted" x="502.54" y="279" text-anchor="middle">14 Dec 22:58</text>
+<line class="grid" x1="648.38" x2="648.38" y1="84" y2="259"/>
+<text class="muted" x="648.38" y="279" text-anchor="middle">15 Dec 00:31</text>
+<path class="cpu_audit" d="M 65.00 252.89 H 72.47 V 242.26 H 98.92 V 186.67 H 101.05 V 177.33 H 551.15 V 162.38 H 565.33 V 123.68 H 566.54 V 99.57 H 648.38" style="fill:none" stroke-width="2.5"/>
+<circle class="cpu_audit" cx="65.00" cy="252.89" r="3"><title>minisforum2 audit · 1161859697884467478761915556 · 14 Dec 18:20 UTC</title></circle>
+<circle class="cpu_audit" cx="72.47" cy="242.26" r="3"><title>minisforum2 audit · 4903955383495268882349134163 · 14 Dec 18:25 UTC</title></circle>
+<circle class="cpu_audit" cx="98.92" cy="186.67" r="3"><title>minisforum2 audit · 9131242028911997295305687040000 · 14 Dec 18:42 UTC</title></circle>
+<circle class="cpu_audit" cx="101.05" cy="177.33" r="3"><title>minisforum2 audit · 32374802723215323591735885303857 · 14 Dec 18:43 UTC</title></circle>
+<circle class="cpu_audit" cx="551.15" cy="162.38" r="3"><title>minisforum2 audit · 245037496570754555958120285732864 · 14 Dec 23:29 UTC</title></circle>
+<circle class="cpu_audit" cx="565.33" cy="123.68" r="3"><title>minisforum2 audit · 46328255928690498962979984471228416 · 14 Dec 23:38 UTC</title></circle>
+<circle class="cpu_audit" cx="566.54" cy="99.57" r="3"><title>minisforum2 audit · 1214423145848145887109589560285517097 · 14 Dec 23:39 UTC</title></circle>
+<path class="gpu_check" d="M 646.71 224.25 H 648.38" style="fill:none" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle class="gpu_check" cx="646.71" cy="224.25" r="3"><title>Americano GPU-assisted check · 56257649211545637149583644992 · 15 Dec 00:30 UTC</title></circle>
+<line class="cpu_audit" x1="22" x2="43" y1="305" y2="305" stroke-width="2.5"/>
+<text class="ink" x="51" y="309">minisforum2 audit</text>
+<line class="gpu_check" x1="280" x2="301" y1="305" y2="305" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text class="ink" x="309" y="309">Americano GPU-assisted check</text>
+<text class="muted" x="695" y="309" text-anchor="end">UTC</text>
+</g>
+</svg>

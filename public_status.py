@@ -6,6 +6,7 @@ import sqlite3
 import subprocess
 import re
 from verify import BOUND,verify
+import checked_height
 import hillclimb_status
 
 def snapshot():
@@ -39,7 +40,7 @@ def snapshot():
     return dict(updated=stamp,cutoff=str(BOUND),outcome=outcome,shards=counts,
                 tests=sum(m['tests'] for m in methods.values()),audited=audited,
                 best_quality=best,services=services,methods=methods,
-                hillclimb=hillclimb_status.snapshot())
+                hillclimb=hillclimb_status.snapshot(),checked_height=checked_height.sample())
 
 def write():
     s=snapshot()
@@ -53,6 +54,7 @@ def write():
     if s['best_quality'] is not None:
         lines.append(f"Highest audited quality, including catalogue entries, is **{s['best_quality']:.12f}**. The target is strictly above 1.5.")
     lines.extend(hillclimb_status.markdown(s["hillclimb"]))
+    lines.extend(checked_height.markdown(s["checked_height"]))
     lines.extend(["","## Workers","", "| Service | State |","|---|---|"])
     for name,state in s['services'].items():
         lines.append(f"| abc-{name} | {state} |")
@@ -63,6 +65,7 @@ def write():
         lines.append(f"| {name} | {m['shards']:,} | {m['tests']:,} |")
     Path("STATUS.md").write_text("\n".join(lines)+"\n")
     Path("status.json").write_text(json.dumps(s,indent=2)+"\n")
+    Path("checked-height.svg").write_text(checked_height.svg(s["checked_height"], s["updated"]))
 
 if __name__=="__main__":
     write()
