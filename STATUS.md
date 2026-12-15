@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-15 02:00:00 UTC · [Machine-readable snapshot](status.json)
+2026-12-15 03:00:01 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -25,9 +25,9 @@ GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**
 
 | Search | Completed shards | Checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 55,445 | 923,449,293,304 | 3 | 67,762 | 0 |
+| minisforum2 | 73,392 | 3,813,384,976,608 | 4 | 80,575 | 0 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
-| Americano GPUs | 11,377 | 275,268 | 2 | 617 | 0 |
+| Americano GPUs | 12,602 | 285,615 | 0 | 0 | 0 |
 
 Individual checks can overlap across methods.
 
