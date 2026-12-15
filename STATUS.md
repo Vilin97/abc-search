@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-14 23:54:24 UTC · [Machine-readable snapshot](status.json)
+2026-12-15 00:00:01 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -25,12 +25,12 @@ GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**
 
 | Search | Completed shards | Checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 33,638 | 877,642,898,268 | 4 | 53,482 | 0 |
+| minisforum2 | 34,008 | 886,663,085,961 | 4 | 53,850 | 0 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
 
 Individual checks can overlap across methods.
 
-The best logged local tower-4 replay is `tow_4(136)`. The accepted bracket is tracked separately above.
+The best logged local tower-4 replay is `tow_4(132)`. The accepted bracket is tracked separately above.
 
 ## Workers
 
