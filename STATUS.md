@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-15 06:31:45 UTC · [Machine-readable snapshot](status.json)
+2026-12-15 07:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -25,13 +25,13 @@ GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**
 
 | Search | Completed shards | Engine checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 116,276 | 3,970,181,724,298 | 4 | 100,385 | 0 |
-| Azure | unavailable | — | — | — | — |
-| Americano GPUs | 13,251 | 303,891 | 2 | 3,915 | 0 |
+| minisforum2 | 124,727 | 4,101,269,922,653 | 4 | 93,497 | 0 |
+| Azure | 696 | 696,713,381 | 0 | 0 | 0 |
+| Americano GPUs | 16,302 | 366,971 | 2 | 864 | 0 |
 
 Engine checks count different operations across methods. On Americano, they count exact residue collisions checked on the CPU.
 
-Americano scanned **475,613,029,669 pool records** across **178,648 modulus passes** in completed GPU shards. A record is counted once per pass, including repeat visits across moduli.
+Americano scanned **647,014,365,897 pool records** across **244,427 modulus passes** in completed GPU shards. A record is counted once per pass, including repeat visits across moduli.
 
 The best logged local tower-4 replay is `tow_4(121)`. The accepted bracket is tracked separately above.
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 06:31:45 UTC",
+  "updated": "2026-12-15 07:00:00 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "A certificate passed the arithmetic checks. Novelty requires separate review.",
   "shards": {
@@ -456,27 +456,36 @@
     },
     "minisforum2_search": {
       "shards": {
-        "done": 116276,
+        "done": 124727,
         "running": 4,
-        "pending": 100385,
+        "pending": 93497,
         "error": 0
       },
-      "tests": 3970181724298
+      "tests": 4101269922653
     },
     "local_replay_upper_seed": 121,
-    "americano_gpu_search": {
+    "azure_search": {
       "shards": {
-        "done": 13251,
-        "running": 2,
-        "pending": 3915,
+        "done": 696,
+        "running": 0,
+        "pending": 0,
         "error": 0
       },
-      "tests": 303891,
+      "tests": 696713381
+    },
+    "americano_gpu_search": {
+      "shards": {
+        "done": 16302,
+        "running": 2,
+        "pending": 864,
+        "error": 0
+      },
+      "tests": 366971,
       "gpu_scans": {
-        "records": 475613029669,
-        "passes": 178648,
-        "counted_shards": 13252,
-        "completed_exact_shards": 13252
+        "records": 647014365897,
+        "passes": 244427,
+        "counted_shards": 16303,
+        "completed_exact_shards": 16303
       }
     }
   },
