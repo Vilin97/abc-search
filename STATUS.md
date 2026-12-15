@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-15 01:14:20 UTC · [Machine-readable snapshot](status.json)
+2026-12-15 02:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -19,15 +19,15 @@ Highest audited quality, including catalogue entries, is **1.519559806450**. The
 
 [Competition standings](https://github.com/Vilin97/abc-hillclimb#standings)
 
-**Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_4(124)`
+**Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_4(121)`
 
 GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**.
 
 | Search | Completed shards | Checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 46,141 | 923,164,607,944 | 4 | 70,815 | 0 |
+| minisforum2 | 55,445 | 923,449,293,304 | 3 | 67,762 | 0 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
-| Americano GPUs | 7,621 | 80,103 | 2 | 1,878 | 0 |
+| Americano GPUs | 11,377 | 275,268 | 2 | 617 | 0 |
 
 Individual checks can overlap across methods.
 
@@ -40,7 +40,7 @@ The best logged local tower-4 replay is `tow_4(121)`. The accepted bracket is tr
 | Measurement | Largest c recorded |
 |---|---:|
 | minisforum2 audit | `1214423145848145887109589560285517097` |
-| Americano GPU-assisted check | `81235509363077142672072858599` |
+| Americano GPU-assisted check | `82072693630580284214840827937` |
 | **Overall recorded maximum** | **`1214423145848145887109589560285517097`** |
 
 The CPU trace covers independently audited reports. The GPU trace starts when height logging was enabled and covers primitive candidates entering the exact host-side radical check after a GPU residue match. The plots do not use configured ceilings, and a checked height does not imply a qualifying triple.
