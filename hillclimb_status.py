@@ -121,6 +121,7 @@ def snapshot():
     except (OSError, ValueError):
         pass
     for variable, key in (("ABC_AZURE_STATUS_HELPER", "azure_search"),
+                          ("ABC_DOPPIO_STATUS_HELPER", "doppio_cpu_search"),
                           ("ABC_AMERICANO_STATUS_HELPER", "americano_gpu_search")):
         helper = os.environ.get(variable)
         if not helper:
@@ -154,6 +155,7 @@ def markdown(data):
               "| Search | Completed shards | Engine checks | Running | Queued | Errors |",
               "|---|---:|---:|---:|---:|---:|"]
     for key, name in (("minisforum2_search", "minisforum2"), ("azure_search", "Azure"),
+                      ("doppio_cpu_search", "Doppio CPU"),
                       ("americano_gpu_search", "Americano GPUs")):
         stats = data.get(key)
         if stats is None:
