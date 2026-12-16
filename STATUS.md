@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-15 23:00:00 UTC · [Machine-readable snapshot](status.json)
+2026-12-16 00:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -19,13 +19,13 @@ Highest audited quality, including catalogue entries, is **1.519559806450**. The
 
 [Competition standings](https://github.com/Vilin97/abc-hillclimb#standings)
 
-**Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_4(121)`
+**Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_3(1689500753429460233903008012917997394)`
 
 GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**.
 
 | Search | Completed shards | Engine checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 236,510 | 5,093,777,031,030 | 4 | 74,703 | 0 |
+| minisforum2 | 241,078 | 5,097,927,343,736 | 4 | 74,643 | 0 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
 | Doppio CPU | 25,380 | 887 | 0 | 0 | 0 |
 | Americano GPUs | 21,128 | 416,538 | 0 | 0 | 0 |
