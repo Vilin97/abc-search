@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 10:00:01 UTC",
+  "updated": "2026-12-24 11:00:00 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "A certificate passed the arithmetic checks. Novelty requires separate review.",
   "shards": {
@@ -447,8 +447,8 @@
   },
   "hillclimb": {
     "services": {
-      "lower": "active",
-      "upper": "active"
+      "lower": "activating",
+      "upper": "activating"
     },
     "public_bounds": {
       "lower": "215580409493697049516355837",
@@ -456,12 +456,12 @@
     },
     "minisforum2_search": {
       "shards": {
-        "done": 331981,
-        "running": 1,
-        "pending": 111,
+        "done": 332812,
+        "running": 0,
+        "pending": 0,
         "error": 0
       },
-      "tests": 5134330883801
+      "tests": 5135869468943
     },
     "local_replay_upper_seed": 121,
     "azure_search": {
