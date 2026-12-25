@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-25 00:00:00 UTC · [Machine-readable snapshot](status.json)
+2026-12-25 01:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
@@ -21,11 +21,11 @@ Highest audited quality, including catalogue entries, is **1.519559806450**. The
 
 **Accepted bracket** · `215580409493697049516355837 ≤ B(0.5) ≤ tow_3(1689500753429460233903008012917997394)`
 
-GPT-6.3 Astra on minisforum2 · lower bound **activating** · upper bound **activating**.
+GPT-6.3 Astra on minisforum2 · lower bound **active** · upper bound **active**.
 
 | Search | Completed shards | Engine checks | Running | Queued | Errors |
 |---|---:|---:|---:|---:|---:|
-| minisforum2 | 345,622 | 5,150,686,087,035 | 2 | 178 | 1 |
+| minisforum2 | 346,412 | 5,151,282,932,055 | 0 | 0 | 1 |
 | Azure | 696 | 696,713,381 | 0 | 0 | 0 |
 | Doppio CPU | 25,380 | 887 | 0 | 0 | 0 |
 | Americano GPUs | 21,128 | 416,538 | 0 | 0 | 0 |
