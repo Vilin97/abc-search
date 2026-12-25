@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 22:00:00 UTC",
+  "updated": "2026-12-25 23:00:01 UTC",
   "cutoff": "613474845886230468750",
   "outcome": "A certificate passed the arithmetic checks. Novelty requires separate review.",
   "shards": {
@@ -447,8 +447,8 @@
   },
   "hillclimb": {
     "services": {
-      "lower": "active",
-      "upper": "active"
+      "lower": "inactive",
+      "upper": "inactive"
     },
     "public_bounds": {
       "lower": "215580409493697049516355837",
@@ -464,15 +464,6 @@
       "tests": 5151282932055
     },
     "local_replay_upper_seed": 121,
-    "azure_search": {
-      "shards": {
-        "done": 696,
-        "running": 0,
-        "pending": 0,
-        "error": 0
-      },
-      "tests": 696713381
-    },
     "doppio_cpu_search": {
       "shards": {
         "done": 25380,
