@@ -1,6 +1,6 @@
 # Search status
 
-2026-12-26 07:00:01 UTC · [Machine-readable snapshot](status.json)
+2026-12-26 08:00:00 UTC · [Machine-readable snapshot](status.json)
 
 **A certificate passed the arithmetic checks. Novelty requires separate review.**
 
